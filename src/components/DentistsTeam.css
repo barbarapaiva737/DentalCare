@@ -1,0 +1,130 @@
+.team-section {
+  background-color: var(--surface);
+  padding: var(--space-4xl) 0;
+}
+
+.team-interactive-wrapper {
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  gap: var(--space-4xl);
+  align-items: stretch;
+}
+
+/* Main Image */
+.team-main-image-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  height: 600px;
+  box-shadow: var(--shadow-md);
+}
+
+.team-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Info Container */
+.team-info-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-xl) 0;
+}
+
+.team-rating {
+  display: flex;
+  gap: 4px;
+  margin-bottom: var(--space-lg);
+}
+
+.dentist-bio {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: var(--space-2xl);
+  max-width: 90%;
+}
+
+.team-divider {
+  width: 40px;
+  height: 3px;
+  background-color: #D34C37; /* Matching the red line from the reference */
+  margin-bottom: var(--space-xl);
+}
+
+.dentist-identity {
+  margin-bottom: var(--space-3xl);
+}
+
+.dentist-name {
+  font-size: 1.8rem;
+  font-family: var(--font-heading);
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.dentist-role {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Thumbnails Row */
+.thumbnail-row {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: auto; /* Pushes to bottom if there is space */
+}
+
+.thumbnail-btn {
+  width: 130px;
+  height: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0;
+  border: none;
+  background: transparent;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.thumbnail-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter var(--transition-normal);
+}
+
+.thumbnail-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.thumbnail-btn:hover img {
+  filter: brightness(1.1);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .team-interactive-wrapper {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+  .team-main-image-wrapper {
+    height: 500px;
+  }
+  .thumbnail-row {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 576px) {
+  .team-main-image-wrapper {
+    height: 400px;
+  }
+  .thumbnail-btn {
+    width: 100px;
+    height: 140px;
+  }
+}

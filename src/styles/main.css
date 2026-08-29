@@ -1,0 +1,10 @@
+/* Main CSS Entry - Imports Component Styles */
+@import '../components/Navbar.css';
+@import '../components/Hero.css';
+@import '../components/StatsBar.css';
+@import '../components/Services.css';
+@import '../components/DentistsTeam.css';
+@import '../components/Testimonials.css';
+@import '../components/CTABanner.css';
+@import '../components/AppointmentModal.css';
+@import '../components/Footer.css';
